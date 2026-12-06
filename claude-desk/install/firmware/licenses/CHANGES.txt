@@ -1,0 +1,15 @@
+클로드 데스크 보드 프로그램 / Claude Desk board firmware
+
+This firmware is a modified version of Physical Taby firmware 1.4.0 by TRIIIS LABS
+(https://github.com/TRIIIS-LABS/firmware-taby), used under the Apache License 2.0
+(see LICENSE-firmware.txt and NOTICE-firmware.txt).
+
+Changes by 방구석 테크랩:
+- Display chip-select pin moved to GPIO46 so the 1.64" board revision shows a picture.
+- Bluetooth / WiFi names changed to DeskDog.
+- The Taby talking character file and all Taby character artwork are not included.
+  Every face in assets.bin is original 클로드 데스크 artwork.
+- The Taby cloud server connection (MQTT) is removed; the board never contacts it.
+
+This product is not made, endorsed or supported by TRIIIS LABS or Anthropic.
+Icons: Lucide / Feather (ISC / MIT), see NOTICE-firmware.txt.
