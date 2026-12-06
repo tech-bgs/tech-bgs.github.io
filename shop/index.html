@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>방구석 테크랩 스토어</title>
+<meta name="description" content="방구석 테크랩이 만든 기기의 케이스를 사고, 설치 파일을 받는 곳.">
+<meta property="og:title" content="방구석 테크랩 스토어">
+<meta property="og:description" content="케이스를 사고, 버튼 하나로 설치해요.">
+<meta property="og:image" content="https://tech-bgs.github.io/img/claude-desk.jpg">
+<style>
+:root{--bg:#f3f2ee;--card:#fff;--ink:#151515;--sub:#6a6a64;--line:#e3e2dc;--btn:#151515;--btnInk:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#111;--card:#1c1c1b;--ink:#f2f2ef;--sub:#9c9c96;--line:#2c2c2a;--btn:#f2f2ef;--btnInk:#111}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:520px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 16px 40px}
+.hero{text-align:center;margin:8px 0 24px}
+.logo{width:72px;height:72px;border-radius:50%;background:var(--ink);color:var(--bg);display:inline-flex;align-items:center;justify-content:center;font-weight:900;font-size:24px;letter-spacing:-.02em}
+h1{font-size:24px;margin:12px 0 2px;letter-spacing:-.01em}
+.tag{color:var(--sub);margin:0;font-size:15px;word-break:keep-all}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0 0 18px;text-decoration:none;color:inherit}
+.shot{display:block;width:100%;aspect-ratio:16/8;object-fit:cover;background:#000}
+.body{padding:16px 18px 18px}
+h2{font-size:20px;margin:0 0 4px;letter-spacing:-.01em}
+.desc{margin:0 0 14px;color:var(--sub);font-size:15px;word-break:keep-all}
+.btn{display:block;text-align:center;font-weight:700;font-size:15px;padding:12px 10px;border-radius:12px;background:var(--btn);color:var(--btnInk)}
+.btn.soon{background:transparent;border:1px dashed var(--line);color:var(--sub)}
+a.card:hover .btn{opacity:.88}
+a.card:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.note{color:var(--sub);font-size:12px;text-align:center;margin:10px 0 0;word-break:keep-all}
+.foot{color:var(--sub);font-size:12px;text-align:center;margin:26px 0 0;word-break:keep-all}
+.foot a{color:var(--sub)}
+</style>
+<!-- 방문자·버튼 통계 (GoatCounter, 쿠키 안 씀): https://bgstech.goatcounter.com -->
+<script data-goatcounter="https://bgstech.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div class="logo">방</div>
+    <h1>방구석 테크랩 스토어</h1>
+    <p class="tag">영상에 나온 기기는 본인이 구매하고,<br>설치와 3D 프린터 출력은 맡길 수 있어요.</p>
+  </section>
+
+  <a class="card" href="../claude-desk/" data-goatcounter-click="shop-claude-desk" data-goatcounter-title="스토어: 클로드 데스크">
+    <video class="shot" src="../img/claude-desk.mp4" poster="../img/claude-desk.jpg" autoplay muted loop playsinline aria-label="자다가 이름을 부르면 깨어나는 노란 책상 로봇"></video>
+    <div class="body">
+      <h2>클로드 데스크</h2>
+      <p class="desc">“헤이 클로드” 하고 부르면 Claude가 대답하는 책상 위 노란 로봇. 맥에서 검색, 알림, 화면 일을 대신 해요.</p>
+      <span class="btn">자세히 보기</span>
+    </div>
+  </a>
+
+  <div class="card">
+    <video class="shot" src="../img/digital-fishtank.mp4" poster="../img/digital-fishtank.jpg" autoplay muted loop playsinline aria-label="먹이를 받아먹는 큐브 속 물고기"></video>
+    <div class="body">
+      <h2>디지털 어항</h2>
+      <p class="desc">물 한 방울 없는 어항. 먹이통을 흔들면 먹이가 떨어지고, 톡 치면 놀라 도망가요.</p>
+      <span class="btn soon">곧 열려요</span>
+    </div>
+  </div>
+
+  <p class="note">구매, 배송, 교환, 환불은 네이버 스마트스토어에서 안내해요.</p>
+  <p class="foot">코드와 부품 링크는 <a href="../">방구석 테크랩</a>에 있어요. 개인이 만든 제품이에요.</p>
+</main>
+</body>
+</html>
