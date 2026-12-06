@@ -37,7 +37,7 @@ section{scroll-margin-top:84px}
 .flowh{margin-top:56px}
 .flow{list-style:none;margin:26px 0 0;padding:0}
 .flow li{position:relative;display:grid;grid-template-columns:56px 1fr;gap:18px;padding:0 0 26px}
-.flow li:not(.end):after{content:"";position:absolute;left:27px;top:62px;bottom:4px;width:2px;background:var(--line)}
+.flow li:not(:last-child):after{content:"";position:absolute;left:27px;top:62px;bottom:4px;width:2px;background:var(--line)}
 .flow .ic{width:56px;height:56px;border-radius:16px;background:var(--sun);display:grid;place-items:center}
 .flow .end .ic{background:var(--ink)}
 .flow svg{width:28px;height:28px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -50,6 +50,45 @@ section{scroll-margin-top:84px}
 .flow .btn+.more{margin-left:12px}
 .flow div>.more:first-of-type{margin-left:0}
 .block .say{flex:1 1 200px}
+.setup{margin-top:56px;scroll-margin-top:84px}
+.setup .sub{font-size:20px;margin:30px 0 14px;letter-spacing:-.02em}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+.shots.one{grid-template-columns:minmax(0,380px)}
+.shots figure{margin:0}
+.shots figcaption{margin-top:12px;color:var(--soft);font-size:15px}
+.shots figcaption b{color:var(--ink)}
+.mock{font:13px/1.45 -apple-system,"Apple SD Gothic Neo",sans-serif;color:#1d1d1f;background:#f2f2f4;border:1px solid #d9d9de;border-radius:14px;padding:14px;box-shadow:0 14px 34px -18px rgba(0,0,0,.35)}
+.mock p{margin:0}
+.mock .row{display:flex;gap:8px;align-items:center;margin-top:8px}
+.mock .sp{justify-content:space-between}.mock .end{justify-content:flex-end}
+.mock .field{background:#fff;border:1px solid #c8c8cf;border-radius:6px;padding:5px 8px;color:#9a9aa2}
+.mock .mbtn{display:inline-block;background:#fff;border:1px solid #c8c8cf;border-radius:6px;padding:3px 12px}
+.mock .link{color:#0a64d8}
+.mock .lbl{font-size:12px;margin:10px 0 5px}.mock .lbl.b{font-weight:700;border-top:1px solid #dcdce1;padding-top:10px}
+.mock .hl{position:relative;display:block;outline:3px solid #f2711c;outline-offset:3px;border-radius:7px}
+.mock span.hl{display:inline-block}
+.mock .pin{position:absolute;top:-14px;right:-14px;width:24px;height:24px;border-radius:50%;background:#f2711c;color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;z-index:1}
+.win{padding:0 18px 16px}
+.win .bar{display:flex;gap:6px;padding:10px 0 6px;margin:0 -6px}.win .bar i{width:11px;height:11px;border-radius:50%;background:#d0d0d5}
+.win .wt{font-weight:700;font-size:15px;text-align:center;margin:4px 0 10px}
+.win .q{font-weight:700;margin-top:6px}.win .a{color:#6e6e73}
+.menubar{display:flex;align-items:center;justify-content:flex-end;gap:12px;padding:9px 14px;border-radius:10px;background:#e9e9ec}
+.menubar .dot{width:16px;height:12px;border-radius:3px;background:#c5c5cb}
+.menubar .glyph{display:block;width:18px;height:18px}
+.menubar .hl.tight{outline-offset:4px}
+.menubar .time{font-size:12px}
+.pop .pill{font-size:11px;color:#1f8a3d;background:#e3f3e8;border-radius:999px;padding:2px 8px}
+.pop .tiles{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.pop .tiles>span{background:#fff;border:1px solid #dcdce1;border-radius:8px;padding:7px 9px;font-weight:600}
+.pop .tiles small{display:block;font-weight:400;font-size:10px;color:#6e6e73}
+.mock.pop,.mock.win{max-width:340px}
+.pop .quit{font-size:11px;color:#8a8a90}
+.pop .ph{font-weight:700;font-size:14px;border-bottom:1px solid #dcdce1;padding-bottom:8px;margin-bottom:8px}
+.pop .tg{display:flex;justify-content:space-between;align-items:center;margin:6px 0}
+.pop .tg i{width:28px;height:16px;border-radius:999px;background:#d0d0d5;position:relative}
+.pop .tg i:after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff}
+.pop .tg i.on{background:#34c759}.pop .tg i.on:after{left:14px}
+.flow .more+.more{margin-left:14px}
 
 .hero{display:grid;grid-template-columns:1fr 1.1fr;gap:52px;align-items:center;padding:30px 0 80px}
 h1{font-size:clamp(38px,6.2vw,62px);font-weight:900;letter-spacing:-.045em;line-height:1.1}
@@ -131,6 +170,7 @@ footer p+p{margin-top:8px}
   .facts,.three,.need{grid-template-columns:1fr;gap:16px}.facts{gap:24px}
   .does li{grid-template-columns:1fr;gap:4px}section{padding:58px 0}
   .guide{padding-bottom:48px}
+  .shots{grid-template-columns:1fr;gap:26px}
   .guide .three{gap:10px;margin-top:22px}.guide .way{display:grid;grid-template-columns:34px 1fr;column-gap:14px;padding:16px 18px;border-radius:20px}.guide .way .num{grid-row:span 2;margin:0}.guide .way h3{font-size:19px}.guide .way p:not(.price){margin:2px 0 0}
   .demo .bot{order:-1;max-width:330px}.demo{gap:20px}
 }
@@ -166,20 +206,72 @@ footer p+p{margin-top:8px}
 
     <h2 class="flowh">이 순서대로 하면 돼요</h2>
     <ol class="flow">
-      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></span><div><small>1단계</small><b>보드 사기</b><p>알리익스프레스에서 보드와 USB-C 선을 사요.</p><a class="btn ghost" href="https://s.click.aliexpress.com/e/_c32RO9Ln" target="_blank" rel="noopener">보드 사러 가기</a></div></li>
-      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></span><div><small>2단계</small><b>케이스 사기</b><p>스마트스토어에서 노란 케이스를 사요.</p><a class="btn" aria-disabled="true">곧 열려요</a></div></li>
-      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M2 19h20M12 7.5v5m-2.5-2.5 2.5 2.5 2.5-2.5"/></svg></span><div><small>3단계</small><b>보드에 설치하기</b><p>보드를 컴퓨터에 꽂고, 설치 페이지에서 버튼을 눌러요. 2~3분이면 끝나요.</p><a class="btn ghost" href="install/" target="_blank" rel="noopener">설치 페이지 열기</a></div></li>
-      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="10" rx="2"/><path d="M10 8.5v2.5M14 8.5v2.5M8 15v4M11 15v4M13 15v4M16 15v4M3 8v4M21 8v4"/></svg></span><div><small>4단계</small><b>케이스에 끼우기</b><p>보드를 케이스에 넣고 받침대를 꽂아요.</p></div></li>
-      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M12 7v7m-3-3 3 3 3-3M8.5 17.5h7"/></svg></span><div><small>5단계</small><b>맥 앱 깔기</b><p>받은 파일을 열고 클로드를 응용 프로그램 폴더로 끌어다 놓아요.</p><a class="btn ghost" href="https://github.com/tech-bgs/claude-desk/releases/latest" target="_blank" rel="noopener">맥 앱 받기</a><a class="more" href="#app">안 열리면 →</a></div></li>
-      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8m-3 3 2 2m-4 0 2 2"/></svg></span><div><small>6단계</small><b>Claude 키 넣기</b><p>앱을 켜면 뜨는 창에 내 Claude 키를 붙여넣어요.</p><a class="more" href="#key">키 만드는 법 →</a></div></li>
-      <li class="end"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></svg></span><div><small>끝</small><b>“헤이 클로드” 부르기</b><p>보드를 맥에 꽂고 불러 보세요. 대답하면 성공이에요.</p></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></span><div><small>1단계</small><b>보드 사기</b><p>알리익스프레스에서 보드와 USB-C 선을 사요. 이미 있는 분은 패스!</p><a class="btn ghost" href="https://s.click.aliexpress.com/e/_c32RO9Ln" target="_blank" rel="noopener">보드 사러 가기</a></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></span><div><small>2단계</small><b>케이스 사기</b><p>스마트스토어에서 노란 케이스를 사요. 필요 없는 분은 패스!</p><a class="btn" aria-disabled="true">곧 열려요</a></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M2 19h20M12 7.5v5m-2.5-2.5 2.5 2.5 2.5-2.5"/></svg></span><div><small>3단계</small><b>보드에 설치하기</b><p>코딩 없이 클릭만으로 설치를 끝낼 수 있어요.</p><a class="btn ghost" href="install/" target="_blank" rel="noopener">설치 페이지 열기</a></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M12 7v7m-3-3 3 3 3-3M8.5 17.5h7"/></svg></span><div><small>4단계</small><b>맥 앱 깔기</b><p>앱과 함께 작동해요. 클로드 데스크 앱을 내려받아 주세요.</p><a class="btn ghost" href="https://github.com/tech-bgs/claude-desk/releases/download/v0.5.1/ClaudeDesk-0.5.1.dmg">맥 앱 받기</a><a class="more" href="#app">안 열리면 →</a></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8m-3 3 2 2m-4 0 2 2"/></svg></span><div><small>5단계</small><b>Claude 키 넣기</b><p>대화는 Claude Haiku를 사용해요. API 키를 받아 주세요.</p><a class="more" href="#key">키 만드는 법 →</a><a class="more" href="#setup">앱에 넣는 법 →</a></div></li>
     </ol>
+
+    <div id="setup" class="setup">
+      <h2>앱 설정 안내</h2>
+      <h3 class="sub">처음 켜면 이 창이 떠요</h3>
+      <div class="shots one">
+        <figure>
+          <div class="mock win">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <p class="wt">클로드에게 Claude 키를 넣어 주세요</p>
+            <p class="q">이게 뭐예요?</p><p class="a">클로드는 Anthropic의 Claude Haiku가 대답해요. 내 Claude API 키가 있어야 말을 알아들어요.</p>
+            <p class="q">돈이 드나요?</p><p class="a">클로드 앱은 무료예요. AI 사용료는 쓴 만큼 Anthropic에 직접 내요.</p>
+            <p class="lbl">Claude API 키를 붙여넣으세요</p>
+            <div class="hl"><span class="pin">1</span><div class="field">sk-ant-...</div></div>
+            <div class="row"><span class="hl"><span class="pin">2</span><span class="mbtn">저장</span></span></div>
+            <div class="row sp"><span class="link">키 만드는 법 보기</span><span class="mbtn">나중에</span></div>
+          </div>
+          <figcaption><b>①</b> 칸에 키를 붙여넣고 <b>②</b> 저장을 눌러요. “다 됐어요!”가 뜨면 끝이에요.</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="sub">창을 닫았다면</h3>
+      <div class="shots">
+        <figure>
+          <div class="mock menubar">
+            <span class="dot"></span><span class="dot"></span><span class="hl tight"><span class="pin">1</span><img class="glyph" src="menubar-icon.png" alt="클로드 아이콘" width="18" height="18"></span><span class="dot"></span><span class="time">오후 4:09</span>
+          </div>
+          <figcaption><b>①</b> 화면 맨 위 메뉴 막대에서 클로드 아이콘을 눌러요.</figcaption>
+        </figure>
+        <figure>
+          <div class="mock pop">
+            <div class="row sp"><b>클로드</b><span class="pill">● 보드 연결됨</span></div>
+            <div class="tiles">
+              <span>대화</span><span>집중</span><span>알림</span><span>습관</span><span>자리 비움</span>
+              <span class="hl"><span class="pin">2</span>설정<small>부르기 · 얼굴 · 내 AI 키</small></span>
+            </div>
+            <div class="row end"><span class="quit">클로드 종료</span></div>
+          </div>
+          <figcaption><b>②</b> <b>설정</b>을 눌러요.</figcaption>
+        </figure>
+        <figure>
+          <div class="mock pop">
+            <p class="ph">‹ 설정</p>
+            <div class="tg"><span>“헤이 클로드” 하고 부르기</span><i class="on"></i></div>
+            <div class="tg"><span>화면에 클로드 얼굴 보이기</span><i></i></div>
+            <p class="lbl b">내 Claude 키 (꼭 필요)</p>
+            <p class="lbl">Claude API 키를 붙여넣으세요</p>
+            <div class="hl"><span class="pin">3</span><div class="field">sk-ant-...</div></div>
+            <div class="row"><span class="mbtn">저장</span></div>
+          </div>
+          <figcaption><b>③</b> “내 Claude 키” 칸에 붙여넣고 저장을 눌러요.</figcaption>
+        </figure>
+      </div>
+      <p class="note">“Claude 키 저장됨”이 보이면 끝이에요. 키를 바꾸려면 “키 지우기”를 누르고 다시 넣어요.</p>
+    </div>
     <p class="note">보드 링크는 제휴 링크예요. 이 링크로 사시면 방구석 테크랩이 소정의 수수료를 받아요. 가격은 똑같아요.</p>
   </section>
 </div>
 
 <nav class="toc" aria-label="이 페이지 안내"><div class="wrap">
-  <a href="#guide">시작 순서</a><a href="#what">할 수 있는 일</a><a href="#app">앱이 안 열릴 때</a><a href="#key">키 만드는 법</a><a href="#faq">자주 묻는 것</a>
+  <a href="#guide">시작 순서</a><a href="#setup">앱 설정</a><a href="#key">키 만드는 법</a><a href="#app">앱이 안 열릴 때</a><a href="#what">할 수 있는 일</a><a href="#faq">자주 묻는 것</a>
 </div></nav>
 
 <section id="what" class="dark"><div class="wrap">
