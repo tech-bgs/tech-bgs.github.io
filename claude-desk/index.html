@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>클로드 데스크 — 부르면 대답하는 책상 위 노란 로봇</title>
+<title>클짱이 — 부르면 대답하는 책상 위 노란 로봇</title>
 <meta name="description" content="이름을 부르면 Claude가 대답하고, 컴퓨터에서 검색·알림·화면 일을 대신 해 주는 책상 위 작은 노란 로봇.">
-<meta property="og:title" content="클로드 데스크">
+<meta property="og:title" content="클짱이">
 <meta property="og:description" content="부르면 대답하는 책상 위 노란 로봇">
 <meta property="og:image" content="https://tech-bgs.github.io/img/claude-desk.jpg">
 <style>
@@ -191,6 +191,15 @@ section{padding:76px 0}
 .cost .sum{margin-top:16px;background:#fff8df;border:1px solid #f0d98a;border-radius:14px;padding:14px 16px}
 .cost .sum b{font-size:18px}
 .cost .fine{margin-top:12px;font-size:13px;color:var(--soft)}
+.price{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.price h3{font-size:20px;letter-spacing:-.02em}
+.price table{margin-top:12px;width:100%;border-collapse:collapse}
+.price td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.price td:first-child{width:100%}
+.price td:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:12px}
+.price td small{display:block;font-weight:400;color:var(--soft);font-size:13px;margin-top:2px}
+.price .fine{margin-top:12px;font-size:13px;color:var(--soft)}
+.price .btns{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
 .cc{background:#fff;border-color:#e3e1db;max-width:460px;padding:16px 18px 18px}
 .cc .top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
@@ -269,7 +278,7 @@ footer p+p{margin-top:8px}
 <body>
 <div class="wrap">
   <header>
-    <span class="name"><i aria-hidden="true"></i>클로드 데스크</span>
+    <span class="name"><i aria-hidden="true"></i>클짱이</span>
     <a class="back" href="../shop/">← 스토어</a>
   </header>
 
@@ -277,7 +286,7 @@ footer p+p{margin-top:8px}
     <div>
       <h1>부르면 대답하는<br><em>책상 위 노란 로봇</em></h1>
       <p class="lead">이름을 부르면 Claude가 대답해요. 이름은 마음대로 정해요. 날씨를 찾고, 알림을 맞추고, 컴퓨터 화면을 보고 대신 눌러 줘요.</p>
-      <div class="mats"><b>필요한 재료</b><ul><li>ESP32-S3 1.64인치 AMOLED 개발보드</li><li>USB-C 케이블 (데이터 전송용)</li><li>3D 프린터로 만든 케이스</li><li>클로드 데스크 앱</li><li>설치 펌웨어</li><li>M1 이상 맥</li></ul></div>
+      <div class="mats"><b>필요한 재료</b><ul><li>ESP32-S3 1.64인치 AMOLED 개발보드</li><li>USB-C 케이블 (데이터 전송용)</li><li>3D 프린터로 만든 케이스</li><li>클짱이 앱</li><li>설치 펌웨어</li><li>M1 이상 맥</li></ul></div>
     </div>
     <div class="photo">
       <video src="../img/claude-desk.mp4" poster="../img/claude-desk.jpg" autoplay muted loop playsinline aria-label="자다가 이름을 부르면 깨어나는 노란 책상 로봇"></video>
@@ -305,10 +314,20 @@ footer p+p{margin-top:8px}
       <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></span><div><small>1단계</small><b>보드 사기</b><p>알리익스프레스에서 보드와 USB-C 선을 사요. 이미 있는 분은 패스!</p><a class="btn ghost" href="https://s.click.aliexpress.com/e/_c32RO9Ln" target="_blank" rel="noopener">보드 사러 가기</a></div></li>
       <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></span><div><small>2단계</small><b>케이스 사기</b><p>스마트스토어에서 노란 케이스를 사요. 필요 없는 분은 패스!</p><a class="btn" aria-disabled="true">곧 열려요</a></div></li>
       <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4.5" width="16" height="11" rx="1.5"/><path d="M2 19h20M12 7.5v5m-2.5-2.5 2.5 2.5 2.5-2.5"/></svg></span><div><small>3단계</small><b>보드에 설치하기</b><p>코딩 없이 클릭만으로 설치를 끝낼 수 있어요.</p><a class="btn ghost" href="install/" target="_blank" rel="noopener">설치 페이지 열기</a></div></li>
-      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M12 7v7m-3-3 3 3 3-3M8.5 17.5h7"/></svg></span><div><small>4단계</small><b>앱 깔기</b><p>앱과 함께 작동해요. 클로드 데스크 앱을 내려받아 주세요.</p><a class="btn ghost" href="https://github.com/tech-bgs/claude-desk/releases/download/v0.5.1/ClaudeDesk-0.5.1.dmg">앱 받기</a><a class="more" href="#app">안 열리면 →</a></div></li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M12 7v7m-3-3 3 3 3-3M8.5 17.5h7"/></svg></span><div><small>4단계</small><b>앱 깔기</b><p>앱과 함께 작동해요. 클짱이 앱을 내려받아 주세요.</p><a class="btn ghost" href="https://github.com/tech-bgs/claude-desk/releases/download/v0.5.1/ClaudeDesk-0.5.1.dmg">앱 받기</a><a class="more" href="#app">안 열리면 →</a></div></li>
       <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8m-3 3 2 2m-4 0 2 2"/></svg></span><div><small>5단계</small><b>Claude 키 넣기</b><p>대화는 Claude Haiku를 사용해요. API 키를 받아 주세요.</p><a class="more" href="#key">키 만드는 법 →</a><a class="more" href="#setup">앱에 넣는 법 →</a></div></li>
     </ol>
     <p class="note">보드 링크는 제휴 링크예요. 이 링크로 사시면 방구석 테크랩이 소정의 수수료를 받아요. 가격은 똑같아요.</p>
+    <div id="price" class="price">
+      <h3>가격</h3>
+      <table>
+        <tr><td>노란 케이스<small>받침대 포함 · 3D 프린터로 하나씩 뽑아요 · 스마트스토어</small></td><td>12,900원<small>배송비 별도</small></td></tr>
+        <tr><td>설치 코드<small>보드 프로그램 + 앱을 쓰는 코드 · 보드 1대에 한 번만 내요</small></td><td>9,900원</td></tr>
+        <tr><td>매달 내는 돈<small>대화 값은 내 Claude 크레딧에서 빠져요 · <a href="#cost">얼마나 드는지</a></small></td><td>없음</td></tr>
+      </table>
+      <div class="btns"><a class="btn" aria-disabled="true">설치 코드 사기 · 곧 열려요</a></div>
+      <p class="fine">보드는 위 알리익스프레스 링크에서 따로 사요. 설치 코드는 결제하면 메일로 와요. 앱 설정에 넣으면 끝이에요.</p>
+    </div>
 
     <div id="use" class="setup">
       <h2>사용 방법</h2>
@@ -319,25 +338,25 @@ footer p+p{margin-top:8px}
           <figcaption><b class="t">① 누른 채로 말하기</b>보드 화면을 손가락으로 누르고 있는 동안 말해요. 손을 떼면 대답해요.</figcaption>
         </figure>
         <figure>
-          <img class="photo" src="use-call.jpg" alt="책상 위에 놓인 노란 클로드 데스크" width="800" height="600" loading="lazy">
+          <img class="photo" src="use-call.jpg" alt="책상 위에 놓인 노란 클짱이" width="800" height="600" loading="lazy">
           <figcaption><b class="t">② 이름 부르고 말하기</b>정해 둔 이름을 불러요. 처음 이름은 “헤이 클로드”예요. 컴퓨터에서 ‘띵’ 소리가 나면 말해요. “헤이 클로드, 내일 날씨 어때?”처럼 이름과 함께 한 번에 말해도 돼요.</figcaption>
         </figure>
         <figure>
-          <img class="photo" src="use-face.jpg" alt="컴퓨터 화면에 떠 있는 노란 클로드 얼굴을 마우스로 누르는 모습" width="800" height="600" loading="lazy">
+          <img class="photo" src="use-face.jpg" alt="컴퓨터 화면에 떠 있는 노란 클짱이 얼굴을 마우스로 누르는 모습" width="800" height="600" loading="lazy">
           <figcaption><b class="t">③ 컴퓨터 화면의 얼굴 누르고 말하기</b>컴퓨터 화면에 뜬 노란 얼굴을 클릭하고 말해요. 다 말했으면 한 번 더 클릭해요.</figcaption>
         </figure>
       </div>
-      <p class="note">③ 얼굴은 설정에서 “화면에 클로드 얼굴 보이기”를 켜면 나와요. 끌어서 옮기고, 오른쪽 클릭하면 숨어요.</p>
+      <p class="note">③ 얼굴은 설정에서 “화면에 클짱이 얼굴 보이기”를 켜면 나와요. 끌어서 옮기고, 오른쪽 클릭하면 숨어요.</p>
 
       <h3 class="sub">앱에서 할 수 있는 것</h3>
       <div class="appmap">
         <figure>
           <div class="mock pop home">
-            <div class="row sp"><b class="ttl">클로드</b><span class="pill">● 보드 연결됨</span></div>
+            <div class="row sp"><b class="ttl">클짱이</b><span class="pill">● 보드 연결됨</span></div>
             <div class="htiles"><span><i class="n">1</i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg><b>대화</b><small>이름 불러서 말 걸기</small></span><span><i class="n">2</i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg><b>집중</b><small>꺼짐</small></span><span><i class="n">3</i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4"/></svg><b>알림</b><small>없음</small></span><span><i class="n">4</i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c.8 3.2 5 5.2 5 10a5 5 0 0 1-10 0c0-2.6 1.4-4.2 2.6-5.2.2 1.6.9 2.6 1.9 3.2C11.4 8 11.5 5.6 12 3z"/></svg><b>습관</b><small>없음</small></span><span><i class="n">5</i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b>자리 비움</b><small>꺼짐</small></span><span><i class="n">6</i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><b>설정</b><small>부르기 · 얼굴 · 내 AI 키</small></span></div>
-            <div class="row end"><span class="quit">클로드 종료</span></div>
+            <div class="row end"><span class="quit">클짱이 종료</span></div>
           </div>
-          <figcaption>컴퓨터 화면 맨 위 메뉴 막대에서 클로드 아이콘을 누르면 이 화면이 나와요. 칸을 누르면 안으로 들어가요.</figcaption>
+          <figcaption>컴퓨터 화면 맨 위 메뉴 막대에서 클짱이 아이콘을 누르면 이 화면이 나와요. 칸을 누르면 안으로 들어가요.</figcaption>
         </figure>
         <ol class="appkeys">
           <li><span class="n">1</span><div><b>대화</b>들은 말과 대답을 글로 봐요. “말하기” 버튼으로도 말을 걸 수 있어요. “대화 새로 시작”을 누르면 앞 대화를 잊어요.</div></li>
@@ -411,9 +430,9 @@ footer p+p{margin-top:8px}
       <figure>
         <div class="mock win">
           <div class="bar"><i></i><i></i><i></i></div>
-          <p class="wt">클로드에게 Claude 키를 넣어 주세요</p>
-          <p class="q">이게 뭐예요?</p><p class="a">클로드는 Anthropic의 Claude Haiku가 대답해요. 내 Claude API 키가 있어야 말을 알아들어요.</p>
-          <p class="q">돈이 드나요?</p><p class="a">클로드 앱은 무료예요. AI 사용료는 쓴 만큼 Anthropic에 직접 내요.</p>
+          <p class="wt">클짱이에게 Claude 키를 넣어 주세요</p>
+          <p class="q">이게 뭐예요?</p><p class="a">클짱이는 Anthropic의 Claude Haiku가 대답해요. 내 Claude API 키가 있어야 말을 알아들어요.</p>
+          <p class="q">돈이 드나요?</p><p class="a">설치 코드 9,900원을 한 번만 내요. AI 사용료는 쓴 만큼 Anthropic에 직접 내요.</p>
           <p class="lbl">Claude API 키를 붙여넣으세요</p>
           <div class="hl"><span class="pin">1</span><div class="field">sk-ant-...</div></div>
           <div class="row"><span class="hl"><span class="pin">2</span><span class="mbtn">저장</span></span></div>
@@ -427,18 +446,18 @@ footer p+p{margin-top:8px}
     <div class="shots">
       <figure>
         <div class="mock menubar">
-          <span class="dot"></span><span class="dot"></span><span class="hl tight"><span class="pin">1</span><img class="glyph" src="menubar-icon.png" alt="클로드 아이콘" width="18" height="18"></span><span class="dot"></span><span class="time">오후 4:09</span>
+          <span class="dot"></span><span class="dot"></span><span class="hl tight"><span class="pin">1</span><img class="glyph" src="menubar-icon.png" alt="클짱이 아이콘" width="18" height="18"></span><span class="dot"></span><span class="time">오후 4:09</span>
         </div>
-        <figcaption><b>①</b> 화면 맨 위 메뉴 막대에서 클로드 아이콘을 눌러요.</figcaption>
+        <figcaption><b>①</b> 화면 맨 위 메뉴 막대에서 클짱이 아이콘을 눌러요.</figcaption>
       </figure>
       <figure>
         <div class="mock pop">
-          <div class="row sp"><b>클로드</b><span class="pill">● 보드 연결됨</span></div>
+          <div class="row sp"><b>클짱이</b><span class="pill">● 보드 연결됨</span></div>
           <div class="tiles">
             <span>대화</span><span>집중</span><span>알림</span><span>습관</span><span>자리 비움</span>
             <span class="hl"><span class="pin">2</span>설정<small>부르기 · 얼굴 · 내 AI 키</small></span>
           </div>
-          <div class="row end"><span class="quit">클로드 종료</span></div>
+          <div class="row end"><span class="quit">클짱이 종료</span></div>
         </div>
         <figcaption><b>②</b> <b>설정</b>을 눌러요.</figcaption>
       </figure>
@@ -446,7 +465,7 @@ footer p+p{margin-top:8px}
         <div class="mock pop">
           <p class="ph">‹ 설정</p>
           <div class="tg"><span>이름 불러서 말 걸기</span><i class="on"></i></div>
-          <div class="tg"><span>화면에 클로드 얼굴 보이기</span><i></i></div>
+          <div class="tg"><span>화면에 클짱이 얼굴 보이기</span><i></i></div>
           <p class="lbl b">내 Claude 키 (꼭 필요)</p>
           <p class="lbl">Claude API 키를 붙여넣으세요</p>
           <div class="hl"><span class="pin">3</span><div class="field">sk-ant-...</div></div>
@@ -464,8 +483,8 @@ footer p+p{margin-top:8px}
   <ol class="steps">
     <li><div><b>컴퓨터가 막으면 “완료”를 눌러요</b>
       <div class="block">
-        <div class="dlg" role="img" aria-label="컴퓨터가 클로드 앱을 막는 창. 휴지통으로 이동 말고 완료를 눌러요.">
-          <strong>‘클로드’을(를) 열지 않음</strong>Apple은 ‘클로드’에 사용자의 Mac에 손상을 입히거나 사용자의 개인정보에 침입할 수 있는 악성 코드가 없음을 확인할 수 없습니다.
+        <div class="dlg" role="img" aria-label="컴퓨터가 클짱이 앱을 막는 창. 휴지통으로 이동 말고 완료를 눌러요.">
+          <strong>‘클짱이’을(를) 열지 않음</strong>Apple은 ‘클짱이’에 사용자의 Mac에 손상을 입히거나 사용자의 개인정보에 침입할 수 있는 악성 코드가 없음을 확인할 수 없습니다.
           <i class="no">휴지통으로 이동</i><i class="yes">완료</i>
         </div>
         <p class="say">“휴지통으로 이동”은 누르지 마세요. 앱이 지워져요.</p>
@@ -480,7 +499,7 @@ footer p+p{margin-top:8px}
   <p class="lead2" style="color:var(--soft);margin-top:8px">Claude 키는 Anthropic 사이트(Claude Console)에서 만들어요. 화면 순서 그대로 따라 하면 돼요.</p>
   <div id="cost" class="cost">
     <h3>돈은 얼마나 드나요?</h3>
-    <p class="lead2">클로드 데스크는 <b>Claude Haiku</b>로 대답해요. Claude 중에 제일 빠르고 제일 싼 모델이라, 말 한 번에 1원도 안 들 때가 많아요.</p>
+    <p class="lead2">클짱이는 <b>Claude Haiku</b>로 대답해요. Claude 중에 제일 빠르고 제일 싼 모델이라, 말 한 번에 1원도 안 들 때가 많아요.</p>
     <table>
       <tr><td>평소 대화 한 번<small>“오늘 뭐 하지?” 같은 말</small></td><td>약 0.3원</td></tr>
       <tr><td>한동안 안 쓰다 처음 말 걸 때<small>1시간 넘게 쉬었다가 첫마디</small></td><td>약 2원</td></tr>
@@ -581,7 +600,7 @@ footer p+p{margin-top:8px}
         <div class="mock cc" role="img" aria-label="API 키 생성 창">
           <p class="ttl">API 키 생성</p>
           <p class="fl">이름</p>
-          <div class="hl"><span class="pin">1</span><div class="in"><span>클로드데스크</span></div></div>
+          <div class="hl"><span class="pin">1</span><div class="in"><span>클짱이</span></div></div>
           <p class="fl">만료</p>
           <div class="hl"><span class="pin">2</span><div class="in red"><span>안 함</span><span>▾</span></div></div>
           <div class="dim"><p class="fl">연결된 계정</p><div class="in"><span>나</span><span>▾</span></div>
@@ -590,9 +609,9 @@ footer p+p{margin-top:8px}
         </div>
         <figcaption><b>①</b> 이름은 아무거나 적어요. <b>②</b> 만료를 눌러 <b>안 함</b>을 골라요. <b>③</b> 키 생성을 눌러요. 흐린 칸 2개는 그대로 둬요.</figcaption>
       </figure>
-      <p class="warn"><b>만료는 꼭 바꿔요.</b> 처음엔 “30일”로 돼 있어요. 그대로 두면 30일 뒤에 키가 꺼져서 클로드가 갑자기 대답을 안 해요.</p></div></li>
+      <p class="warn"><b>만료는 꼭 바꿔요.</b> 처음엔 “30일”로 돼 있어요. 그대로 두면 30일 뒤에 키가 꺼져서 클짱이가 갑자기 대답을 안 해요.</p></div></li>
 
-    <li><div><b>키를 복사해서 클로드 앱에 붙여넣어요</b>
+    <li><div><b>키를 복사해서 클짱이 앱에 붙여넣어요</b>
       <figure>
         <div class="mock cc" role="img" aria-label="API 키 저장 창">
           <p class="ttl">API 키 저장</p>
@@ -602,7 +621,7 @@ footer p+p{margin-top:8px}
           <div class="skip"><span class="x">안 써요</span><div class="code">curl https://api.anthropic.com/v1/messages \<br>&nbsp;&nbsp;--header "x-api-key: sk-ant-…" \<br>&nbsp;&nbsp;…</div></div>
           <div class="end2"><span class="hl" style="display:inline-block"><span class="pin">2</span><span class="b2">완료</span></span></div>
         </div>
-        <figcaption><b>①</b> 위쪽 칸 오른쪽의 복사 버튼을 눌러요. 클로드 앱에 붙여넣고 저장한 다음에 <b>②</b> 완료를 눌러요.</figcaption>
+        <figcaption><b>①</b> 위쪽 칸 오른쪽의 복사 버튼을 눌러요. 클짱이 앱에 붙여넣고 저장한 다음에 <b>②</b> 완료를 눌러요.</figcaption>
       </figure>
       <p class="warn"><b>창을 닫으면 키를 다시 못 봐요.</b> 앱에 먼저 넣고 닫아요. 잃어버렸으면 키를 새로 만들면 돼요. 키는 남에게 보여 주지 마세요.</p>
       <a class="more" href="#setup" style="display:inline-block;margin-top:12px;color:var(--soft)">앱에 넣는 법 보기 →</a></div></li>
@@ -612,18 +631,20 @@ footer p+p{margin-top:8px}
 <section id="faq" style="padding-top:0"><div class="wrap">
   <h2 style="margin-bottom:20px">자주 묻는 것</h2>
   <details><summary>윈도우에서도 되나요?</summary><p>맥 앱만 있어요. 윈도우 앱은 준비 중이에요. 보드에 프로그램을 넣는 건 윈도우에서도 돼요.</p></details>
-  <details><summary>사용료가 따로 드나요?</summary><p>클로드 데스크는 따로 돈을 받지 않아요. 대답할 때마다 Claude 사용료가 내 Anthropic 크레딧에서 빠져나가요. 평소 대화는 한 번에 1원도 안 들어요. <a href="#cost">얼마나 드는지 보기</a></p></details>
+  <details><summary>사용료가 따로 드나요?</summary><p>설치 코드 9,900원을 한 번만 내요. 매달 내는 돈은 없어요. 대답할 때마다 Claude 사용료가 내 Anthropic 크레딧에서 빠져나가요. 평소 대화는 한 번에 1원도 안 들어요. <a href="#cost">얼마나 드는지 보기</a></p></details>
   <details><summary>내 말이 밖으로 나가나요?</summary><p>부르는 이름을 알아듣는 건 컴퓨터 안에서 해요. 부른 다음 말한 내용은 대답을 만들려고 Anthropic으로 가요. 화면 일을 시키면 화면 사진도 가요.</p></details>
-  <details><summary>화면 기록, 손쉬운 사용 권한을 물어요</summary><p>화면을 보고 눌러 달라고 처음 시키면 물어요. 시스템 설정에서 클로드를 켜 주세요. 말한 내용과 화면 사진은 대답을 만들려고 Anthropic으로 가요. 키는 이 컴퓨터 안에만 저장돼요.</p></details>
+  <details><summary>화면 기록, 손쉬운 사용 권한을 물어요</summary><p>화면을 보고 눌러 달라고 처음 시키면 물어요. 시스템 설정에서 클짱이를 켜 주세요. 말한 내용과 화면 사진은 대답을 만들려고 Anthropic으로 가요. 키는 이 컴퓨터 안에만 저장돼요.</p></details>
   <details><summary>카메라는 왜 쓰나요?</summary><p>“자리 비울게”를 켰을 때만, 누가 컴퓨터 화면을 보는지 카메라(노트북 카메라나 웹캠)로 확인하려고 써요. 사진은 저장하지 않아요.</p></details>
   <details><summary>아이패드나 휴대폰으로 보드에 넣을 수 있나요?</summary><p>안 돼요. 컴퓨터의 크롬이나 엣지에서만 돼요. 사파리도 안 돼요.</p></details>
-  <details><summary>Anthropic이 만든 제품인가요?</summary><p>아니요. 클로드(Claude)는 Anthropic의 AI 이름이고, 이 로봇은 개인이 만든 거예요.</p></details>
+  <details><summary>설치 코드는 어디에 쓰나요?</summary><p>앱 설정에 한 번 넣으면 돼요. 코드 하나로 보드 1대를 써요. 컴퓨터를 바꿔도 같은 보드면 새 컴퓨터에 다시 넣으면 돼요.</p></details>
+  <details><summary>환불되나요?</summary><p>설치 코드는 앱에 넣기 전이면 결제하고 7일 안에 환불돼요. 넣은 뒤에는 디지털 상품이라 환불이 안 돼요. 단, 안내대로 했는데 작동하지 않으면 환불해 드려요. 케이스 교환·환불은 스마트스토어에서 안내해요.</p></details>
+  <details><summary>Anthropic이 만든 제품인가요?</summary><p>아니요. 대답은 Anthropic의 AI인 Claude가 하지만, 클짱이는 개인이 만든 로봇이에요.</p></details>
 </div></section>
 
 <footer><div class="wrap">
-  <p>클로드 데스크는 개인이 만든 제품이에요. Anthropic, TRIIIS LABS의 공식 제품이 아니에요.</p>
+  <p>클짱이는 개인이 만든 제품이에요. Anthropic, TRIIIS LABS의 공식 제품이 아니에요.</p>
   <p>보드 프로그램은 TRIIIS LABS의 Taby 펌웨어(Apache 2.0)를 고친 거예요. <a href="install/firmware/licenses/CHANGES.txt" target="_blank" rel="noopener">바꾼 내용</a> · <a href="install/firmware/licenses/LICENSE-firmware.txt" target="_blank" rel="noopener">라이선스</a> · <a href="install/firmware/licenses/NOTICE-firmware.txt" target="_blank" rel="noopener">고지</a></p>
-  <p>구매, 배송, 교환, 환불은 네이버 스마트스토어에서 안내해요. · 만든 사람: 방구석 테크랩</p>
+  <p>케이스 구매·배송·교환·환불은 네이버 스마트스토어에서, 설치 코드 결제는 Polar에서 해요. · 만든 사람: 방구석 테크랩</p>
 </div></footer>
 
 <script>
