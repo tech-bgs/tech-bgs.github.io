@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>클짱이 시작하기</title>
+<meta name="description" content="클짱이를 사서 첫 대화까지, 순서대로.">
+<meta property="og:title" content="클짱이">
+<meta property="og:description" content="부르면 대답하는 책상 위 노란 로봇">
+<meta property="og:image" content="https://tech-bgs.github.io/img/klzzangi.jpg">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="name" href="../"><i aria-hidden="true"></i>클짱이</a>
+  <nav class="mainnav" aria-label="클짱이 메뉴"><a href="../">소개</a><a href="../start/" class="on" aria-current="page">시작하기</a><a href="../guide/">사용 설명서</a></nav>
+</div></header>
+<div class="wrap">
+  <div class="pagehead">
+    <h1>시작하기</h1>
+    <p class="lead">위에서부터 하나씩 하면 돼요. 처음 한 번만 하면 끝이에요.</p>
+  </div>
+</div>
+<nav class="toc" aria-label="단계"><div class="wrap">
+  <a href="#s1">1 사기</a><a href="#s2">2 보드에 설치</a><a href="#s3">3 앱 깔기</a><a href="#s4">4 Claude 키</a><a href="#s5">5 말 걸기</a>
+</div></nav>
+<div class="wrap">
+<ol class="path">
+  <li id="s1"><span class="no">1</span><div>
+    <h2>필요한 것 사기</h2>
+    <p class="lead2">세 가지를 사요. 이미 있는 건 넘어가요.</p>
+    <h3 class="sub">보드와 USB-C 선 <span class="tag must">필수</span></h3>
+    <p class="lead2">Waveshare ESP32-S3-Touch-AMOLED-1.64 보드예요. 선은 데이터가 되는 USB-C 선이어야 해요(충전 전용 선은 안 돼요). 제휴 링크라 방구석 테크랩이 소정의 수수료를 받아요. 가격은 똑같아요.</p>
+    <a class="btn ghost" href="https://s.click.aliexpress.com/e/_c32RO9Ln" target="_blank" rel="noopener">보드 사러 가기 (알리익스프레스)</a>
+    <h3 class="sub">노란 케이스 <span class="tag opt">선택</span></h3>
+    <p class="lead2">12,900원 + 배송비 3,500원. 받침대가 들어 있어요.</p>
+    <a class="btn ghost" href="#">케이스 사러 가기 (스마트스토어)</a>
+    <h3 class="sub">설치 코드 <span class="tag must">필수</span></h3>
+    <p class="lead2">9,900원, 한 번만 내요. 결제하면 메일로 코드가 와요. 2단계에서 써요.</p>
+    <a class="btn ghost" href="#">설치 코드 사기</a>
+  </div></li>
+
+  <li id="s2"><span class="no">2</span><div>
+    <h2>보드에 설치하기</h2>
+    <p class="lead2">보드를 USB-C 선으로 컴퓨터에 꽂고, 설치 페이지에서 설치 코드를 넣고 버튼을 눌러요. 2~3분 걸려요. 컴퓨터의 크롬이나 엣지에서만 돼요(사파리, 휴대폰은 안 돼요).</p>
+    <a class="btn" href="../install/" target="_blank" rel="noopener">설치 페이지 열기</a>
+    <p class="note">보드 화면 전체가 노랗게 바뀌고 “OPEN DESKDOG”이 뜨면 다음 단계로 가요.</p>
+  </div></li>
+
+  <li id="s3"><span class="no">3</span><div>
+    <h2>맥에 클짱이 앱 깔기</h2>
+    <p class="lead2">받은 파일을 열고, <b>클짱이</b>를 <b>Applications</b> 폴더로 끌어다 놓아요. 그다음 응용 프로그램에서 클짱이를 열어요.</p>
+    <a class="btn" href="https://github.com/tech-bgs/klzzangi/releases/download/v0.6.0/Klzzangi-0.6.0.dmg">앱 받기 (맥, 0.6.0)</a>
+    <details><summary>앱이 안 열리면</summary>
+  <ol class="steps">
+    <li><div><b>컴퓨터가 막으면 “완료”를 눌러요</b>
+      <div class="block">
+        <div class="dlg" role="img" aria-label="컴퓨터가 클짱이 앱을 막는 창. 휴지통으로 이동 말고 완료를 눌러요.">
+          <strong>‘클짱이’을(를) 열지 않음</strong>Apple은 ‘클짱이’에 사용자의 Mac에 손상을 입히거나 사용자의 개인정보에 침입할 수 있는 악성 코드가 없음을 확인할 수 없습니다.
+          <i class="no">휴지통으로 이동</i><i class="yes">완료</i>
+        </div>
+        <p class="say">“휴지통으로 이동”은 누르지 마세요. 앱이 지워져요.</p>
+      </div></div></li>
+    <li><div><b>시스템 설정 → 개인정보 보호 및 보안 → 그래도 열기</b><p>아래로 내리면 있어요. 컴퓨터 암호나 지문을 넣어요.</p></div></li>
+    <li><div><b>마이크를 쓴다고 물으면 “허용”</b></div></li>
+  </ol>
+    </details>
+  </div></li>
+
+  <li id="s4"><span class="no">4</span><div>
+    <h2>Claude 키 만들어서 넣기</h2>
+    <p class="lead2">클짱이는 Anthropic의 Claude가 대답해요. 그래서 내 Claude 키가 있어야 해요. Claude Console에서 만들고, 처음 켜면 뜨는 창에 붙여넣어요.</p>
+    <a class="btn ghost" href="https://platform.claude.com" target="_blank" rel="noopener">Claude Console 열기</a>
+    <details><summary>키 만드는 법 (화면 순서대로)</summary>
+  <ol class="steps ksteps">
+    <li><div><b>Claude Console에 가입해요</b>
+      <p class="lead2">평소 쓰는 Claude 구독(Pro, Max)과는 따로 결제해요.</p>
+      <a class="btn ghost" href="https://platform.claude.com" target="_blank" rel="noopener">Claude Console 열기</a></div></li>
+
+    <li><div><b>왼쪽 메뉴에서 [지출 및 사용량]을 눌러요</b>
+      <figure>
+        <div class="mock cc" role="img" aria-label="Claude Console 왼쪽 메뉴">
+          <div class="side">
+            <span class="cur">대시보드</span>
+            <span class="grp">개발</span><span>메시지 ›</span><span>에이전트 ›</span><span>리소스 ›</span>
+            <span class="grp">조직</span><span>키 ›</span>
+            <span class="hl" style="display:block"><span class="pin">1</span><span>지출 및 사용량 ›</span></span>
+            <span>고객 ›</span><span>설정 ›</span>
+          </div>
+        </div>
+        <figcaption><b>①</b> 가입하면 첫 화면(대시보드)이 나와요. 왼쪽 메뉴 “조직” 아래 <b>지출 및 사용량</b>을 눌러요.</figcaption>
+      </figure></div></li>
+
+    <li><div><b>[결제 관리]를 눌러요</b>
+      <figure>
+        <div class="mock cc" role="img" aria-label="지출 및 사용량 화면">
+          <div class="end2" style="margin:0 0 10px"><span class="hl" style="display:inline-block"><span class="pin">1</span><span class="b2">결제 관리</span></span></div>
+          <div class="card"><small>크레딧 잔액</small><div class="row2"><span class="big" style="margin:4px 0 0">US$0.00</span><span class="pill2">자동 충전 꺼짐</span></div></div>
+          <div class="card dim" style="margin-top:8px"><small>토큰 사용량</small><span class="big" style="margin:4px 0 0">그래프</span></div>
+        </div>
+        <figcaption><b>①</b> 오른쪽 위 <b>결제 관리</b>를 눌러요.</figcaption>
+      </figure></div></li>
+
+    <li><div><b>카드를 등록하고 [크레딧 구매]를 눌러요</b>
+      <figure>
+        <div class="mock cc" role="img" aria-label="결제 페이지">
+          <p class="ttl">결제</p>
+          <p class="fl">크레딧 잔액</p>
+          <div class="row2"><span class="ttl">US$0.00</span><span class="btns"><span class="b1">자동 충전 설정</span><span class="hl" style="display:inline-block"><span class="pin">2</span><span class="b2">크레딧 구매</span></span></span></div>
+          <hr>
+          <div class="row2"><span class="ttl">결제 정보</span><span class="hl" style="display:inline-block"><span class="pin">1</span><span class="b2">결제 수단 추가</span></span></div>
+          <p class="fl">결제 수단</p>
+          <div class="in"><span>등록한 카드가 여기 보여요</span></div>
+        </div>
+        <figcaption><b>①</b> 처음이면 아래쪽 <b>결제 수단 추가</b>로 카드를 먼저 등록해요. 이미 카드가 보이면 넘어가요. <b>②</b> 위쪽 <b>크레딧 구매</b>를 눌러요.</figcaption>
+      </figure></div></li>
+
+    <li><div><b>US$5를 골라 사요</b>
+      <figure>
+        <div class="mock cc" role="img" aria-label="크레딧 추가 창">
+          <p class="ttl">크레딧 추가</p>
+          <div class="amt" style="margin-top:10px">
+            <span class="hl" style="display:block"><span class="pin">1</span>US$5<small>시작용</small></span>
+            <span>US$20<small>추천</small></span><span>US$100<small>확장용</small></span><span>기타</span>
+          </div>
+          <div class="tot"><span>총 결제 금액</span><span>US$5.00</span></div>
+          <div class="in"><span>내 카드</span><span>▾</span></div>
+          <span class="hl wide"><span class="pin">2</span><span class="b2" style="display:block">US$5 크레딧 구매</span></span>
+        </div>
+        <figcaption><b>①</b> <b>US$5</b>를 골라요. 처음엔 US$20이 골라져 있어요. <b>②</b> 구매를 눌러요.</figcaption>
+      </figure>
+      <p class="note">대답할 때마다 쓴 만큼 빠져나가요. 산 크레딧은 1년이 지나면 사라져요.</p></div></li>
+
+    <li><div><b>첫 화면으로 돌아와 [API 키 받기]를 눌러요</b>
+      <figure>
+        <div class="mock cc" role="img" aria-label="Claude Console 첫 화면">
+          <div class="top"><span class="ttl">안녕하세요</span><span class="btns"><span class="hl" style="display:inline-block"><span class="pin">1</span><span class="b1">API 키 받기</span></span><span class="b2">에이전트 빌드</span></span></div>
+          <div class="cards">
+            <div class="card"><small>조직 크레딧</small><span class="big">US$0.00</span><span class="b1">잔액 충전</span></div>
+            <div class="card"><small>이번 달 지출</small><span class="big">US$0.00</span><small>한도 US$100</small></div>
+          </div>
+        </div>
+        <figcaption>왼쪽 메뉴 맨 위 <b>대시보드</b>를 눌러 첫 화면으로 와요. <b>①</b> 오른쪽 위 <b>API 키 받기</b>를 눌러요.</figcaption>
+      </figure></div></li>
+
+    <li><div><b>4개 중 [기타 위치]를 골라요</b>
+      <figure>
+        <div class="mock cc" role="img" aria-label="Claude API에 연결 창. 기타 위치를 골라요.">
+          <p class="ttl">Claude API에 연결</p>
+          <p class="sub2" style="margin:2px 0 10px">코드는 어디에서 실행되나요?</p>
+          <div class="opts">
+            <div class="opt dim"><b>내 컴퓨터</b><small>ant CLI로 로그인하세요.</small><span class="tag">키 필요 없음</span></div>
+            <div class="opt dim"><b>클라우드 또는 Kubernetes</b><span class="tag">키 필요 없음</span></div>
+            <div class="opt dim"><b>CI 파이프라인</b><span class="tag">키 필요 없음</span></div>
+            <div class="opt hl"><span class="pin">1</span><b>기타 위치</b><small>API 키가 필요한 도구를 포함하여 API 키를 사용합니다.</small></div>
+          </div>
+        </div>
+        <figcaption><b>①</b> 오른쪽 아래 <b>기타 위치</b>만 눌러요. 나머지 3개는 개발자용이라 안 써요.</figcaption>
+      </figure></div></li>
+
+    <li><div><b>키 이름을 적고, 만료를 “안 함”으로 바꿔요</b>
+      <figure>
+        <div class="mock cc" role="img" aria-label="API 키 생성 창">
+          <p class="ttl">API 키 생성</p>
+          <p class="fl">이름</p>
+          <div class="hl"><span class="pin">1</span><div class="in"><span>클짱이</span></div></div>
+          <p class="fl">만료</p>
+          <div class="hl"><span class="pin">2</span><div class="in red"><span>안 함</span><span>▾</span></div></div>
+          <div class="dim"><p class="fl">연결된 계정</p><div class="in"><span>나</span><span>▾</span></div>
+          <p class="fl">범위</p><div class="in"><span>기본 워크스페이스</span><span>▾</span></div></div>
+          <div class="end2"><span class="hl" style="display:inline-block"><span class="pin">3</span><span class="b2">키 생성</span></span></div>
+        </div>
+        <figcaption><b>①</b> 이름은 아무거나 적어요. <b>②</b> 만료를 눌러 <b>안 함</b>을 골라요. <b>③</b> 키 생성을 눌러요. 흐린 칸 2개는 그대로 둬요.</figcaption>
+      </figure>
+      <p class="warn"><b>만료는 꼭 바꿔요.</b> 처음엔 “30일”로 돼 있어요. 그대로 두면 30일 뒤에 키가 꺼져서 클짱이가 갑자기 대답을 안 해요.</p></div></li>
+
+    <li><div><b>키를 복사해서 클짱이 앱에 붙여넣어요</b>
+      <figure>
+        <div class="mock cc" role="img" aria-label="API 키 저장 창">
+          <p class="ttl">API 키 저장</p>
+          <p class="sub2" style="margin:2px 0 10px">아래 키를 기록해 두세요. <b>다시 확인할 수 없습니다.</b></p>
+          <div class="key"><span>sk-ant-usr-1Ab2Cd…</span><span class="hl" style="display:inline-block"><span class="pin">1</span><span class="ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1f1e1b" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg></span></span></div>
+          <p class="fl">첫 번째 요청으로 키를 테스트하세요:</p>
+          <div class="skip"><span class="x">안 써요</span><div class="code">curl https://api.anthropic.com/v1/messages \<br>&nbsp;&nbsp;--header "x-api-key: sk-ant-…" \<br>&nbsp;&nbsp;…</div></div>
+          <div class="end2"><span class="hl" style="display:inline-block"><span class="pin">2</span><span class="b2">완료</span></span></div>
+        </div>
+        <figcaption><b>①</b> 위쪽 칸 오른쪽의 복사 버튼을 눌러요. 클짱이 앱에 붙여넣고 저장한 다음에 <b>②</b> 완료를 눌러요.</figcaption>
+      </figure>
+      <p class="warn"><b>창을 닫으면 키를 다시 못 봐요.</b> 앱에 먼저 넣고 닫아요. 잃어버렸으면 키를 새로 만들면 돼요. 키는 남에게 보여 주지 마세요.</p>
+      </div></li>
+  </ol>
+    </details>
+    <details><summary>돈은 얼마나 드나요?</summary>
+  <div id="cost" class="cost">
+    <h3>돈은 얼마나 드나요?</h3>
+    <p class="lead2">클짱이는 <b>Claude Haiku</b>로 대답해요. Claude 중에 제일 빠르고 제일 싼 모델이라, 말 한 번에 1원도 안 들 때가 많아요.</p>
+    <table>
+      <tr><td>평소 대화 한 번<small>“오늘 뭐 하지?” 같은 말</small></td><td>약 0.3원</td></tr>
+      <tr><td>한동안 안 쓰다 처음 말 걸 때<small>1시간 넘게 쉬었다가 첫마디</small></td><td>약 2원</td></tr>
+      <tr><td>날씨·뉴스 검색<small>인터넷을 찾아보는 질문</small></td><td>약 15~30원</td></tr>
+      <tr><td>컴퓨터 화면 보고 대신 누르기<small>화면을 여러 번 보며 클릭</small></td><td>약 10원 안팎</td></tr>
+    </table>
+    <div class="sum"><b>하루 20번 말 걸고, 3번 검색하면</b><br>하루 약 50~100원, 한 달 약 1,500~3,000원이에요. US$5(약 7,000원)를 충전하면 이렇게 2~4달 써요.</div>
+    <p class="fine">대화 값은 실제로 써 본 기록, 검색 값은 Anthropic 가격표로 계산했어요(검색 1번 US$0.01). 1달러=1,400원으로 계산했고, 화면 누르기는 계산값이에요. 많이 쓰면 더 나와요.</p>
+  </div>
+    </details>
+    <h3 class="sub">앱에 키 넣기</h3>
+    <div class="shots one">
+      <figure>
+        <div class="mock win">
+          <div class="bar"><i></i><i></i><i></i></div>
+          <p class="wt">클짱이에게 Claude 키를 넣어 주세요</p>
+          <p class="q">이게 뭐예요?</p><p class="a">클짱이는 Anthropic의 Claude Haiku가 대답해요. 내 Claude API 키가 있어야 말을 알아들어요.</p>
+          <p class="q">돈이 드나요?</p><p class="a">설치 코드 9,900원을 한 번만 내요. AI 사용료는 쓴 만큼 Anthropic에 직접 내요.</p>
+          <p class="lbl">Claude API 키를 붙여넣으세요</p>
+          <div class="hl"><span class="pin">1</span><div class="field">sk-ant-...</div></div>
+          <div class="row"><span class="hl"><span class="pin">2</span><span class="mbtn">저장</span></span></div>
+          <div class="row sp"><span class="link">키 만드는 법 보기</span><span class="mbtn">나중에</span></div>
+        </div>
+        <figcaption><b>①</b> 칸에 키를 붙여넣고 <b>②</b> 저장을 눌러요. “다 됐어요!”가 뜨면 끝이에요.</figcaption>
+      </figure>
+    </div>
+    <details><summary>그 창을 닫았다면</summary>
+    <div class="shots">
+    <div class="shots">
+      <figure>
+        <div class="mock menubar">
+          <span class="dot"></span><span class="dot"></span><span class="hl tight"><span class="pin">1</span><img class="glyph" src="../menubar-icon.png" alt="클짱이 아이콘" width="18" height="18"></span><span class="dot"></span><span class="time">오후 4:09</span>
+        </div>
+        <figcaption><b>①</b> 화면 맨 위 메뉴 막대에서 클짱이 아이콘을 눌러요.</figcaption>
+      </figure>
+      <figure>
+        <div class="mock pop">
+          <div class="row sp"><b>클짱이</b><span class="pill">● 보드 연결됨</span></div>
+          <div class="tiles">
+            <span>대화</span><span>집중</span><span>알림</span><span>습관</span><span>자리 비움</span>
+            <span class="hl"><span class="pin">2</span>설정<small>기본 · 성격 · 키 · 정보</small></span>
+          </div>
+          <div class="row end"><span class="quit">클짱이 종료</span></div>
+        </div>
+        <figcaption><b>②</b> <b>설정</b>을 눌러요.</figcaption>
+      </figure>
+      <figure>
+        <div class="mock pop">
+          <p class="ph">‹ 설정</p>
+          <div class="seg"><span>기본</span><span>성격</span><span class="on hl"><span class="pin">3</span>키·목소리</span><span>정보</span></div>
+          <p class="lbl b">내 Claude 키 (꼭 필요)</p>
+          <p class="lbl">Claude API 키를 붙여넣으세요</p>
+          <div class="hl"><span class="pin">4</span><div class="field">sk-ant-...</div></div>
+          <div class="row"><span class="mbtn">저장</span></div>
+        </div>
+        <figcaption><b>③</b> 위쪽 <b>키·목소리</b> 탭을 누르고, <b>④</b> “내 Claude 키” 칸에 붙여넣고 저장을 눌러요.</figcaption>
+      </figure>
+    </div>
+    <p class="note">“Claude 키 저장됨”이 보이면 끝이에요. 키를 바꾸려면 “키 지우기”를 누르고 다시 넣어요.</p>
+    </details>
+  </div></li>
+
+  <li id="s5" class="done"><span class="no">5</span><div>
+    <h2>말 걸어 보기</h2>
+    <p class="lead2">“<b>클짱이, 안녕?</b>” 하고 불러 보세요. 대답하면 끝이에요!</p>
+    <p class="note">안 되면 보드 화면을 손가락으로 누른 채로 말해 보세요. 그래도 안 되면 <a href="../guide/#trouble">안 될 때</a>를 봐요.</p>
+    <h3 class="sub">더 해 보기 <span class="tag opt">선택</span></h3>
+    <p class="lead2"><a href="../guide/#voice">더 자연스러운 목소리로 바꾸기</a> · <a href="../guide/#persona">말투 바꾸기</a> · <a href="../guide/#name">부르는 이름 바꾸기</a></p>
+  </div></li>
+</ol>
+</div>
+<footer><div class="wrap">
+  <p>클짱이는 개인이 만든 제품이에요. Anthropic, TRIIIS LABS의 공식 제품이 아니에요.</p>
+  <p>보드 프로그램은 TRIIIS LABS의 Taby 펌웨어(Apache 2.0)를 고친 거예요. <a href="../install/firmware/licenses/CHANGES.txt" target="_blank" rel="noopener">바꾼 내용</a> · <a href="../install/firmware/licenses/LICENSE-firmware.txt" target="_blank" rel="noopener">라이선스</a> · <a href="../install/firmware/licenses/NOTICE-firmware.txt" target="_blank" rel="noopener">고지</a></p>
+  <p>케이스 구매·배송·교환·환불은 네이버 스마트스토어에서 해요. · 문의 techbgs.lab@gmail.com · 만든 사람: 방구석 테크랩 · <a href="../../shop/">스토어</a></p>
+</div></footer>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.toc a')),bar=document.querySelector('.toc'),cur;
+  var spots=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function mark(){
+    var y=bar.getBoundingClientRect().bottom+40,on=-1;
+    spots.forEach(function(el,i){if(el&&el.getBoundingClientRect().top<=y)on=i});
+    if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)on=spots.length-1;
+    if(on===cur)return;cur=on;
+    links.forEach(function(a,i){a.classList.toggle('on',i===on);if(i===on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+    var a=links[on];if(a){var w=a.parentNode;w.scrollTo({left:a.offsetLeft-(w.clientWidth-a.offsetWidth)/2,behavior:'smooth'})}
+  }
+  addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
+})();
+</script>
+<script src="../help-chat.js" data-endpoint="https://klzzangi-help.tech-bgs.workers.dev" defer></script>
+</body>
+</html>
