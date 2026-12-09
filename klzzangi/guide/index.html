@@ -108,63 +108,78 @@
   </section>
 
   <section id="voice" class="guidesec">
+    <style>
+      #voice .shot{display:block;width:auto;max-width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+      #voice .shotrow{display:grid;gap:14px;margin-top:16px}
+      #voice .shotrow figure{margin:0}
+      #voice .sn{display:inline-block;min-width:26px;padding:1px 7px;margin-right:6px;border-radius:8px;background:var(--ink);color:#fff;font-size:13px;font-weight:800;text-align:center}
+      #voice .fix{margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--paper);border:1px solid var(--line)}
+      #voice .fix summary{cursor:pointer;font-weight:700;color:var(--ink)}
+    </style>
     <h2>목소리 바꾸기 (구글 HD 목소리, 선택)</h2>
     <p class="note" style="margin-top:0">기본은 맥 목소리예요. 구글 키를 넣으면 사람처럼 자연스러운 목소리로 말해요. 한 달 100만 자까지 무료라 평소처럼 쓰면 돈이 거의 안 나가요. 넘으면 넘은 만큼 구글에 돈을 내요.</p>
-    <p class="note"><b>준비물:</b> 구글 계정(지메일), 카드 1장, 휴대폰(문자 인증). 아래 링크는 <b>지메일에 로그인한 브라우저</b>에서 눌러요. 15분쯤 걸려요.</p>
+    <p class="note"><b>준비물:</b> 구글 계정(지메일), 카드 1장, 휴대폰(문자 인증). 15분쯤 걸려요.<br>
+    <b>팁:</b> 구글 계정이 여러 개 로그인돼 있으면 꼬일 수 있어요. 크롬 <b>시크릿 창</b>(⌘ + Shift + N)을 열고, 쓸 계정 하나로만 로그인한 뒤 아래 버튼을 눌러요.<br>
+    사진 속 빨간 네모와 번호 순서대로 누르면 돼요. 회색으로 가린 곳은 개인정보라 가린 거예요.</p>
   <ol class="steps ksteps">
     <li><div><b>구글 클라우드 가입하고 카드 등록하기</b>
       <a class="btn ghost" href="https://console.cloud.google.com/freetrial" target="_blank" rel="noopener">구글 클라우드 무료 가입 열기</a>
-      <p class="lead2">“Google Cloud 무료로 사용해 보기” 화면이 차례로 나와요.</p>
-      <p class="lead2"><b style="display:inline;font-size:inherit">1/2단계:</b> 국가 <b style="display:inline;font-size:inherit">대한민국</b>, 체크박스 2개 모두 체크 → <b style="display:inline;font-size:inherit">계속</b></p>
-      <figure>
-        <div class="mock cc" role="img" aria-label="구글 화면: 총 2단계 중 2단계 결제 정보 확인. 연락처 정보, 결제 수단 추가, 무료로 시작하기 버튼">
-          <p class="ttl">총 2단계 중 2단계 결제 정보 확인</p>
-          <p class="fl">연락처 정보</p>
-          <div class="hl" style="display:block;margin-bottom:10px"><span class="pin">1</span><div class="in"><span>이름과 주소를 추가 ＋</span></div></div>
-          <p class="fl">결제 수단</p>
-          <div class="hl" style="display:block;margin-bottom:10px"><span class="pin">2</span><div class="in"><span>결제 수단 추가 ＋</span></div></div>
-          <span class="hl" style="display:inline-block"><span class="pin">3</span><span class="b2">무료로 시작하기</span></span>
-        </div>
-        <figcaption><b>①</b> <b>이름과 주소를 추가</b>: 맨 위 “프로필 유형”을 <b>개인</b>으로 바꾸고(처음엔 회사명으로 돼 있어요) 주소, 이름을 넣고 저장. 이어서 본인 확인 창이 떠요: 주민번호 앞 7자리, 통신사, 휴대폰 번호 → 문자로 온 6자리 입력. <b>②</b> <b>결제 수단 추가 → 신용카드 또는 체크카드 추가</b> → 카드 번호, 만료일, 비밀번호 앞 2자리 → <b>카드 저장</b>. <b>③</b> <b>무료로 시작하기</b>.</figcaption>
-      </figure>
-      <p class="lead2">끝나면 화면 맨 위 왼쪽에 <b style="display:inline;font-size:inherit">My First Project</b>가 보여요. 이 프로젝트에 카드가 연결돼 있어요. 무료 체험 중에는 자동으로 돈이 나가지 않는다고 구글 화면에 나와요.</p>
-      <p class="lead2"><b style="display:inline;font-size:inherit">예전에 가입했으면:</b> 바로 “결제” 화면이 떠요. 이 단계는 넘어가요.</p></div></li>
+      <p class="lead2">“환영합니다” 창이 먼저 뜨면: 국가 <b style="display:inline;font-size:inherit">대한민국</b>, 체크박스 2개 → <b style="display:inline;font-size:inherit">동의 및 계속하기</b>. 그다음 위 버튼을 한 번 더 눌러요.</p>
+      <p class="lead2">“추가 액세스 권한 필요” 화면이 뜨면: <b style="display:inline;font-size:inherit">액세스 요청은 누르지 마세요.</b> 시크릿 창에서 처음부터 다시 해요.</p>
+      <div class="shotrow">
+        <figure><img class="shot" src="voice/g01.png" width="684" height="826" loading="lazy" alt="총 2단계 중 1단계 계정 정보 화면. 1 국가 대한민국, 2 체크박스 2개, 3 계속">
+          <figcaption><span class="sn">1-1</span><b>①</b> 국가 <b>대한민국</b> <b>②</b> 체크박스 2개 모두 체크 <b>③</b> <b>계속</b></figcaption></figure>
+        <figure><img class="shot" src="voice/g02.png" width="649" height="530" loading="lazy" alt="총 2단계 중 2단계 결제 정보 확인 화면. 1 이름과 주소를 추가">
+          <figcaption><span class="sn">1-2</span><b>①</b> <b>이름과 주소를 추가</b>. 카드 넣는 칸은 아직 안 보여요. 주소를 저장하면 나타나요.</figcaption></figure>
+        <figure><img class="shot" src="voice/g03.png" width="671" height="918" loading="lazy" alt="연락처 정보 창. 1 프로필 유형 개인, 2 저장">
+          <figcaption><span class="sn">1-3</span><b>①</b> 맨 위 <b>프로필 유형</b>을 <b>개인</b>으로 바꿔요. 처음엔 “회사명”으로 돼 있고, 가입한 뒤에는 못 바꿔요. 이어서 도/시, 시/군/구, 상세 주소, 동·호, 법적 이름(본명), 우편번호를 넣고 <b>②</b> <b>저장</b>.</figcaption></figure>
+        <figure><img class="shot" src="voice/g04.png" width="610" height="672" loading="lazy" alt="연락처 정보가 채워진 화면. 1 결제 수단 추가">
+          <figcaption><span class="sn">1-4</span>연락처 칸에 내 이름이 보이면 <b>①</b> <b>결제 수단 추가</b>.</figcaption></figure>
+        <figure><img class="shot" src="voice/g05.png" width="760" height="378" loading="lazy" alt="결제 수단 추가 창. 1 신용카드 또는 체크카드 추가">
+          <figcaption><span class="sn">1-5</span><b>①</b> <b>신용카드 또는 체크카드 추가</b>.</figcaption></figure>
+        <figure><img class="shot" src="voice/g06.png" width="565" height="919" loading="lazy" alt="본인 확인 창. 1 주민등록번호 앞 7자리, 2 이동통신사, 3 전화번호, 4 저장하고 계속하기">
+          <figcaption><span class="sn">1-6</span>카드 번호보다 <b>본인 확인</b>이 먼저 나와요. 주소는 아까 넣은 게 들어 있어요. <b>①</b> 주민등록번호 <b>앞 7자리</b>(생년월일 6자리 + 뒷자리 첫 숫자) <b>②</b> 통신사 <b>③</b> 휴대폰 번호 <b>④</b> <b>저장하고 계속하기</b>.</figcaption></figure>
+        <figure><img class="shot" src="voice/g07.png" width="751" height="595" loading="lazy" alt="OTP 입력 창. 1 코드 입력, 2 확인">
+          <figcaption><span class="sn">1-7</span><b>①</b> 문자로 온 <b>6자리</b> 숫자 <b>②</b> <b>확인</b>.</figcaption></figure>
+        <figure><img class="shot" src="voice/g08.png" width="629" height="441" loading="lazy" alt="신용카드 또는 체크카드 추가 창. 1 카드 번호, 2 만료일, 3 비밀번호 앞 2자리, 4 카드 저장">
+          <figcaption><span class="sn">1-8</span><b>①</b> 카드 번호 <b>②</b> 만료일(월/년) <b>③</b> 카드 비밀번호 <b>앞 2자리</b> <b>④</b> <b>카드 저장</b>.</figcaption></figure>
+        <figure><img class="shot" src="voice/g09.png" width="518" height="534" loading="lazy" alt="카드가 등록된 화면. 1 무료로 시작하기">
+          <figcaption><span class="sn">1-9</span>카드가 보이면 <b>①</b> <b>무료로 시작하기</b>.</figcaption></figure>
+        <figure><img class="shot" src="voice/g10.png" width="722" height="717" loading="lazy" alt="가입이 끝난 구글 클라우드 첫 화면. 1 맨 위 프로젝트 이름 My First Project">
+          <figcaption><span class="sn">1-10</span>이 화면이 나오면 가입 끝이에요. <b>①</b> 맨 위 왼쪽 프로젝트 이름이 <b>My First Project</b>예요. 카드는 이 프로젝트에 연결돼 있어요. 무료 체험 중에는 자동으로 돈이 나가지 않는다고 화면에 나와요.</figcaption></figure>
+      </div>
+      <p class="lead2"><b style="display:inline;font-size:inherit">예전에 가입했으면:</b> 가입 화면 대신 “결제” 화면이 떠요. 이 단계는 넘어가요.</p></div></li>
 
     <li><div><b>음성 기능 켜기</b>
-      <a class="btn ghost" href="https://console.cloud.google.com/flows/enableapi?apiid=texttospeech.googleapis.com" target="_blank" rel="noopener">음성 기능 켜기 열기</a>
-      <figure>
-        <div class="mock cc" role="img" aria-label="구글 화면: API에 대한 액세스 사용 설정. 1 프로젝트 확인에서 다음, 2 API 사용 설정에서 사용 설정 버튼">
-          <div class="row2"><span class="b1">My First Project ▾</span><span class="hl" style="display:inline-block"><span class="pin">1</span><span>프로젝트 이름 확인</span></span></div>
-          <p class="ttl">API에 대한 액세스 사용 설정</p>
-          <div class="row2"><span>1 프로젝트 확인</span><span class="hl" style="display:inline-block"><span class="pin">2</span><span class="b2">다음</span></span></div>
-          <hr>
-          <div class="row2"><span>2 API 사용 설정</span><span class="hl" style="display:inline-block"><span class="pin">3</span><span class="b2">사용 설정</span></span></div>
+      <a class="btn ghost" href="https://console.cloud.google.com/apis/library/texttospeech.googleapis.com" target="_blank" rel="noopener">음성 기능 화면 열기</a>
+      <p class="lead2">먼저 맨 위 왼쪽 프로젝트 이름이 <b style="display:inline;font-size:inherit">My First Project</b>인지 봐요(사진 1-10의 ①). 다른 이름(My Project 2 같은)이면 눌러서 My First Project로 바꿔요. <b style="display:inline;font-size:inherit">여기서 제일 많이 틀려요.</b></p>
+      <div class="shotrow">
+        <figure><img class="shot" src="voice/g11.png" width="634" height="245" loading="lazy" alt="Cloud Text-to-Speech API 화면. 1 사용 버튼">
+          <figcaption><span class="sn">2-1</span><b>①</b> <b>사용</b>을 누르고 잠깐 기다려요. 버튼이 <b>관리</b>로 바뀌고 옆에 “API 사용 설정됨”이 보이면 된 거예요.</figcaption></figure>
+      </div>
+      <details class="fix"><summary>“결제 필요” 창이 뜨면</summary>
+        <p class="lead2">카드가 연결 안 된 프로젝트를 고른 거예요. 제일 쉬운 방법은 <b style="display:inline;font-size:inherit">취소</b>를 누르고 맨 위 프로젝트를 My First Project로 바꾼 뒤 다시 <b style="display:inline;font-size:inherit">사용</b>을 누르는 거예요. 지금 프로젝트에 카드를 연결하려면 아래처럼 해요.</p>
+        <div class="shotrow">
+          <figure><img class="shot" src="voice/g12.png" width="543" height="180" loading="lazy" alt="결제 필요 창. 1 결제 사용 설정">
+            <figcaption><span class="sn">A</span><b>①</b> <b>결제 사용 설정</b>.</figcaption></figure>
+          <figure><img class="shot" src="voice/g13.png" width="490" height="185" loading="lazy" alt="결제 계정이 없는 프로젝트 화면. 1 결제 계정 연결">
+            <figcaption><span class="sn">B</span><b>①</b> <b>결제 계정 연결</b>. 옆의 “결제 계정 관리”는 누르지 마세요. 결제 계정을 새로 만드는 쪽으로 돌아가게 돼요.</figcaption></figure>
+          <figure><img class="shot" src="voice/g14.png" width="670" height="375" loading="lazy" alt="프로젝트의 결제 계정 설정 창. 1 결제 계정 고르기, 2 계정 설정">
+            <figcaption><span class="sn">C</span><b>①</b> 결제 계정(“내 결제 계정 1” 같은 이름)을 고르고 <b>②</b> <b>계정 설정</b>. 이렇게 했으면 3단계 키도 <b>이 프로젝트에서</b> 만들어요.</figcaption></figure>
         </div>
-        <figcaption><b>①</b> 맨 위 왼쪽 프로젝트 이름이 <b>My First Project</b>인지 봐요. 다른 이름(My Project 2 같은)이면 눌러서 My First Project로 바꿔요. <b>②</b> <b>다음</b> <b>③</b> <b>사용 설정</b>.</figcaption>
-      </figure>
-      <p class="lead2"><b style="display:inline;font-size:inherit">“결제 필요” 창이 뜨면:</b> 카드가 없는 프로젝트를 고른 거예요. 창에서 <b style="display:inline;font-size:inherit">결제 사용 설정</b> → “내 결제 계정 1” 고르고 <b style="display:inline;font-size:inherit">계정 설정</b>을 누르면 돼요. 그래도 안 되면 1단계가 덜 된 거예요.</p></div></li>
+      </details></div></li>
 
     <li><div><b>키 만들기</b>
       <a class="btn ghost" href="https://console.cloud.google.com/apis/credentials" target="_blank" rel="noopener">키 만드는 화면 열기</a>
-      <figure>
-        <div class="mock cc" role="img" aria-label="구글 화면: 사용자 인증 정보. 위쪽 사용자 인증 정보 만들기를 누르고 메뉴 맨 위 API 키를 고름">
-          <div class="row2"><span class="ttl">사용자 인증 정보</span><span class="hl" style="display:inline-block"><span class="pin">1</span><span class="b2">+ 사용자 인증 정보 만들기 ▾</span></span></div>
-          <div class="card"><div class="hl" style="display:block;margin-bottom:10px"><span class="pin">2</span><span class="b2" style="display:inline-block">API 키</span></div><small>OAuth 클라이언트 ID</small><br><small>서비스 계정</small></div>
-        </div>
-        <figcaption><b>①</b> 위쪽 <b>+ 사용자 인증 정보 만들기</b> <b>②</b> 메뉴 맨 위 <b>API 키</b>. 노란 “OAuth 동의 화면” 안내가 보여도 무시해요.</figcaption>
-      </figure>
-      <figure>
-        <div class="mock cc" role="img" aria-label="구글 화면: API 키 만들기. 이름, API 제한사항 선택, 만들기 버튼">
-          <p class="ttl">API 키 만들기</p>
-          <p class="fl">이름</p>
-          <div class="in"><span>API 키 1개</span></div>
-          <p class="fl" style="margin-top:10px">API 제한사항 선택</p>
-          <div class="hl" style="display:block;margin-bottom:10px"><span class="pin">1</span><div class="in"><span>Cloud Text-to-Speech API ▾</span></div></div>
-          <p class="fl" style="margin-bottom:14px">애플리케이션 제한사항: 없음 (그대로)</p>
-          <span class="hl" style="display:inline-block"><span class="pin">2</span><span class="b2">만들기</span></span>
-        </div>
-        <figcaption>이름은 그대로 둬요. <b>①</b> <b>API 제한사항 선택</b>을 눌러 <b>Cloud Text-to-Speech API</b>를 체크해요(목록에 없으면 2단계가 안 된 거예요). <b>②</b> <b>만들기</b>.</figcaption>
-      </figure>
+      <p class="lead2">여기서도 맨 위 왼쪽 프로젝트 이름이 2단계와 같은지 봐요.</p>
+      <div class="shotrow">
+        <figure><img class="shot" src="voice/g15.png" width="740" height="574" loading="lazy" alt="사용자 인증 정보 화면. 1 사용자 인증 정보 만들기">
+          <figcaption><span class="sn">3-1</span><b>①</b> 위쪽 <b>+ 사용자 인증 정보 만들기</b>. 노란 “OAuth 동의 화면” 안내는 무시해요.</figcaption></figure>
+        <figure><img class="shot" src="voice/g16.png" width="715" height="577" loading="lazy" alt="사용자 인증 정보 만들기 메뉴. 1 API 키">
+          <figcaption><span class="sn">3-2</span><b>①</b> 메뉴 맨 위 <b>API 키</b>.</figcaption></figure>
+        <figure><img class="shot" src="voice/g17.png" width="554" height="824" loading="lazy" alt="API 키 만들기 창. 1 API 제한사항 선택, 2 애플리케이션 제한사항 없음, 3 만들기">
+          <figcaption><span class="sn">3-3</span>이름은 그대로 둬요. 파란 “서비스 계정 필요” 안내 상자는 무시해요. <b>①</b> <b>API 제한사항 선택</b>을 눌러 <b>Cloud Text-to-Speech API</b>를 체크해요. 목록에 없으면 2단계가 안 됐거나 프로젝트가 달라요. <b>②</b> 애플리케이션 제한사항은 <b>없음</b> 그대로 <b>③</b> <b>만들기</b>.</figcaption></figure>
+      </div>
       <p class="lead2">키(AIza로 시작하는 긴 글자)가 나오면 복사해요. 이 키는 남에게 보여 주지 마세요.</p></div></li>
 
     <li><div><b>클짱이에 붙여넣기</b>
