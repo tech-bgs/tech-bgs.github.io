@@ -46,10 +46,27 @@
   const send = form.querySelector("button");
   const history = [];
 
+  // Text with web addresses turned into links (no HTML from the answer is ever used).
+  function fill(el, text) {
+    el.textContent = "";
+    const re = /https:\/\/[^\s)<>"']+/g;
+    let last = 0, m;
+    while ((m = re.exec(text))) {
+      let url = m[0].replace(/[.,!?)]+$/, "");
+      el.appendChild(document.createTextNode(text.slice(last, m.index)));
+      const a = document.createElement("a");
+      a.href = url; a.textContent = url; a.target = "_blank"; a.rel = "noopener";
+      a.style.color = "#0b57d0"; a.style.wordBreak = "break-all";
+      el.appendChild(a);
+      last = m.index + url.length;
+    }
+    el.appendChild(document.createTextNode(text.slice(last)));
+  }
+
   function add(role, text) {
     const d = document.createElement("div");
     d.className = "m " + (role === "user" ? "u" : "a");
-    d.textContent = text;
+    fill(d, text);
     log.appendChild(d);
     log.scrollTop = log.scrollHeight;
     return d;
@@ -89,7 +106,7 @@
     } catch {
       answer = "연결이 안 돼요. 잠시 뒤 다시 해 주세요.";
     }
-    wait.textContent = answer;
+    fill(wait, answer);
     history.push({ role: "assistant", content: answer });
     send.disabled = false;
     log.scrollTop = log.scrollHeight;
