@@ -48,12 +48,13 @@ esp-web-install-button button[slot="activate"]{font:inherit;font-weight:800;font
   </section>
 
   <section class="card install" id="codecard">
-    <h2>설치 코드</h2>
-    <p id="codeoff" class="box warn" hidden>설치 코드 판매를 준비하고 있어요. 곧 열려요.</p>
+    <h2>구매 확인</h2>
+    <p id="codeoff" class="box warn" hidden>판매를 준비하고 있어요. 곧 열려요.</p>
     <form id="codeform" hidden>
-      <p class="note" style="margin-top:0">결제하면 메일로 온 설치 코드를 넣어요.</p>
-      <input id="code" autocomplete="off" placeholder="메일로 온 설치 코드" style="width:100%;font-size:16px;padding:12px;border-radius:12px;border:1px solid #ccc">
-      <button type="submit" style="margin-top:10px">코드 확인</button>
+      <p class="note" style="margin-top:0"><a href="https://litt.ly/tech_bgs">리틀리</a>에서 결제하면 카카오톡 알림톡으로 <b>주문번호</b>(숫자 16자리)가 와요. 주문번호와 결제할 때 넣은 메일을 넣어요.</p>
+      <input id="order" inputmode="numeric" autocomplete="off" placeholder="주문번호 (숫자 16자리)" style="width:100%;font-size:16px;padding:12px;border-radius:12px;border:1px solid #ccc">
+      <input id="email" type="email" autocomplete="email" placeholder="결제할 때 넣은 메일" style="width:100%;font-size:16px;padding:12px;border-radius:12px;border:1px solid #ccc;margin-top:8px">
+      <button type="submit" style="margin-top:10px">확인</button>
       <p id="codemsg" class="note"></p>
     </form>
   </section>
@@ -71,7 +72,7 @@ esp-web-install-button button[slot="activate"]{font:inherit;font-weight:800;font
     <h2>순서</h2>
     <ol>
       <li>보드를 USB-C 선으로 컴퓨터에 꽂아요.</li>
-      <li>위에 <b>설치 코드</b>를 넣고, 나오는 <b>보드에 설치하기</b>를 눌러요.</li>
+      <li>위에 <b>주문번호</b>와 <b>메일</b>을 넣고, 나오는 <b>보드에 설치하기</b>를 눌러요.</li>
       <li>장치를 고르고 <b>연결</b> → <b>Install</b>을 눌러요.</li>
       <li>끝날 때까지 선을 빼지 말고 기다려요. 브라우저에 <b>Installation complete</b>가 뜨면 끝이에요.</li>
       <li>보드에 <b>SET UP DESKDOG</b>이 뜨면 화면의 <b>USB-C</b>를 손가락으로 눌러요.</li>
@@ -93,32 +94,39 @@ esp-web-install-button button[slot="activate"]{font:inherit;font-weight:800;font
   보드 프로그램은 TRIIIS LABS의 Taby 펌웨어(Apache 2.0)를 고친 거예요. <a href="firmware/licenses/CHANGES.txt">바꾼 내용</a> · <a href="firmware/licenses/LICENSE-firmware.txt">라이선스</a> · <a href="firmware/licenses/NOTICE-firmware.txt">고지</a></p>
 </main>
 <script>
-// 설치 코드 (Polar license key). ORG empty = selling not switched on yet -> install stays closed.
+// 구매 확인: 리틀리 주문번호 + 결제한 메일, checked by our Google Apps Script ("클짱이 설치 확인").
+// SELLING false = install stays closed for everyone.
 (function () {
-  var ORG = "";
+  var SELLING = true;
+  var API = "https://script.google.com/macros/s/AKfycbzEbiKpaMHIoJLGvShEE7Kh0KjpRNHVZDDaqZ7hIzNAUNYngL_VtNBQkk9QKqLrpg8XDg/exec";
   var off = document.getElementById("codeoff"), form = document.getElementById("codeform");
   var msg = document.getElementById("codemsg"), card = document.getElementById("installcard");
-  if (!ORG) { off.hidden = false; return; }
+  if (!SELLING) { off.hidden = false; return; }
   form.hidden = false;
+  var busy = false;
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    var key = document.getElementById("code").value.trim();
-    if (!key) return;
-    msg.textContent = "확인하는 중…";
-    fetch("https://api.polar.sh/v1/customer-portal/license-keys/validate", {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ key: key, organization_id: ORG })
-    }).then(function (r) { return r.json().then(function (j) { return [r.status, j]; }); })
-      .then(function (x) {
-        if (x[0] === 200 && x[1].status === "granted") {
+    if (busy) return;
+    var order = document.getElementById("order").value.replace(/\D/g, "");
+    var email = document.getElementById("email").value.trim().toLowerCase();
+    if (!order || email.indexOf("@") < 0) { msg.textContent = "주문번호와 결제할 때 넣은 메일을 둘 다 넣어 주세요."; return; }
+    busy = true;
+    msg.textContent = "확인하는 중… (몇 초 걸려요)";
+    fetch(API, {
+      method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ action: "check", order: order, email: email })
+    }).then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j.ok) {
           msg.textContent = "확인됐어요. 아래 버튼으로 설치해요.";
           card.hidden = false;
           card.scrollIntoView({ behavior: "smooth" });
         } else {
-          msg.textContent = "코드가 맞지 않아요. 메일에 온 코드를 그대로 붙여넣어 주세요.";
+          msg.textContent = j.why || "주문을 확인하지 못했어요. 잠시 뒤 다시 눌러 주세요.";
         }
       })
-      .catch(function () { msg.textContent = "인터넷 연결을 확인하고 다시 눌러 주세요."; });
+      .catch(function () { msg.textContent = "인터넷 연결을 확인하고 다시 눌러 주세요."; })
+      .then(function () { busy = false; });
   });
 })();
 </script>
