@@ -35,6 +35,9 @@ tr:last-child th,tr:last-child td{padding-bottom:0}
 th{width:44%;padding-right:14px}
 .foot{font-size:12px;color:var(--sub);text-align:center;margin-top:24px}
 .foot a{color:var(--sub)}
+.show{padding:0;overflow:hidden}
+.show video{display:block;width:100%;height:auto}
+.show p{margin:0;padding:14px 18px 16px}
 .keep{margin:0 0 16px}
 .ad{font-size:15px;font-weight:700;margin:0 0 14px}
 .part{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
@@ -49,7 +52,12 @@ th{width:44%;padding-right:14px}
 <body>
 <main>
   <h1>디지털 어항 설치</h1>
-  <p class="lead">코딩 없이 버튼 하나로 보드에 물고기를 넣어요.</p>
+  <p class="lead">코딩 없이 버튼 하나로 보드에 물고기 한 마리를 넣어요.</p>
+
+  <section class="card show">
+    <video src="img/fish.mp4" poster="img/fish.jpg" width="1080" height="900" autoplay muted loop playsinline aria-label="큐브 속에서 헤엄치는 파란 물고기 한 마리"></video>
+    <p><b>설치하면 이 물고기 한 마리가 나와요.</b><br>다른 영상에 나온 상어와 물고기 가족은 들어 있지 않아요.</p>
+  </section>
 
   <p class="box ok keep"><b>이 페이지 주소를 저장해 두세요.</b> 부품이 나중에 와도 이 주소에서 설치할 수 있어요.</p>
 
