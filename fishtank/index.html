@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>디지털 어항 설치</title>
+<meta name="description" content="코딩 없이 버튼 하나로 보드에 디지털 어항을 넣어요.">
+<script type="module" src="https://unpkg.com/esp-web-tools@10.5.2/dist/web/install-button.js?module"></script>
+<style>
+:root{--bg:#f1f4f8;--card:#fff;--ink:#131722;--sub:#5d6675;--line:#dde3ec;--btn:#2f55d4;--btnInk:#fff;--warn:#fff3d1;--warnInk:#5a4500;--ok:#e4effe;--okInk:#1c3f86}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0f16;--card:#161b26;--ink:#eef2f8;--sub:#98a3b5;--line:#262e3d;--btn:#6d8dff;--btnInk:#0b1020;--warn:#392f08;--warnInk:#ffe08a;--ok:#152547;--okInk:#b4ccff}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 16px 48px}
+h1{font-size:26px;margin:4px 0;letter-spacing:-.01em}
+h2{font-size:18px;margin:0 0 10px}
+p,li,td,th{word-break:keep-all}
+.lead{color:var(--sub);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 16px}
+ol,ul{margin:0;padding-left:1.3em}
+li{margin:0 0 8px}
+li:last-child{margin-bottom:0}
+code{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14px}
+.install{text-align:center;padding:24px 18px}
+button.go{font:inherit;font-weight:800;font-size:18px;padding:16px 28px;border-radius:14px;border:0;background:var(--btn);color:var(--btnInk);cursor:pointer;width:100%;max-width:340px}
+.note{font-size:14px;color:var(--sub);margin:12px 0 0}
+.box{border-radius:12px;padding:12px 14px;font-size:15px}
+.warn{background:var(--warn);color:var(--warnInk)}
+.ok{background:var(--ok);color:var(--okInk)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:10px 0;border-top:1px solid var(--line)}
+tr:first-child th,tr:first-child td{border-top:0;padding-top:0}
+tr:last-child th,tr:last-child td{padding-bottom:0}
+th{width:44%;padding-right:14px}
+.foot{font-size:12px;color:var(--sub);text-align:center;margin-top:24px}
+.foot a{color:var(--sub)}
+.keep{margin:0 0 16px}
+.ad{font-size:15px;font-weight:700;margin:0 0 14px}
+.part{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.part:last-of-type{padding-bottom:0}
+.part div{flex:1;min-width:0}
+.part .instead{flex:none;font-weight:700;color:var(--ink)}
+.part div span{display:block;font-size:14px;color:var(--sub);word-break:keep-all}
+.buy{flex:none;text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);color:var(--ink);background:var(--bg)}
+</style>
+<script data-goatcounter="https://bgstech.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main>
+  <h1>디지털 어항 설치</h1>
+  <p class="lead">코딩 없이 버튼 하나로 보드에 물고기를 넣어요.</p>
+
+  <p class="box ok keep"><b>이 페이지 주소를 저장해 두세요.</b> 부품이 나중에 와도 이 주소에서 설치할 수 있어요.</p>
+
+  <section class="card">
+    <h2>부품 사는 곳</h2>
+    <p class="ad">제휴 링크예요. 아래 링크로 사시면 제가 수수료를 받아요.</p>
+    <div class="part"><div><b>보드</b><span>Waveshare ESP32-S3-Touch-AMOLED-1.64</span></div><a class="buy" href="https://s.click.aliexpress.com/e/_c32RO9Ln" target="_blank" rel="sponsored noopener" data-goatcounter-click="fishtank-install-board" data-goatcounter-title="어항 설치 페이지 보드 구매">보드 구매</a></div>
+    <div class="part"><div><b>큐브</b><span>30mm 크리스탈 큐브 (빔스플리터)</span></div><a class="buy" href="https://s.click.aliexpress.com/e/_c3lFu9FF" target="_blank" rel="sponsored noopener" data-goatcounter-click="fishtank-install-cube" data-goatcounter-title="어항 설치 페이지 큐브 구매">큐브 구매</a></div>
+    <div class="part"><div><b>먹이통</b><span>따로 안 사도 돼요</span></div><span class="instead">손가락으로 대체했어요</span></div>
+  </section>
+
+  <section class="card">
+    <h2>준비</h2>
+    <ul>
+      <li><b>컴퓨터</b>와 <b>크롬</b> (휴대폰으로는 설치가 안 돼요)</li>
+      <li><b>USB-C 선</b> (충전만 되는 선은 안 돼요. 휴대폰 사진을 컴퓨터로 옮길 수 있는 선이면 돼요)</li>
+    </ul>
+  </section>
+
+  <section class="card install">
+    <esp-web-install-button manifest="firmware/manifest.json">
+      <button class="go" slot="activate">보드에 설치하기</button>
+      <div slot="unsupported" class="box warn">이 브라우저에서는 안 돼요. <b>컴퓨터</b>에서 <b>크롬</b>으로 이 페이지를 열어 주세요.</div>
+      <div slot="not-allowed" class="box warn">보안 연결에서만 돼요. 주소가 https로 시작하는지 확인해 주세요.</div>
+    </esp-web-install-button>
+    <p class="note">보드에 원래 들어 있던 내용은 지워져요.</p>
+  </section>
+
+  <section class="card">
+    <h2>설치 순서</h2>
+    <ol>
+      <li>보드를 컴퓨터에 꽂아요.</li>
+      <li><b>보드에 설치하기</b>를 눌러요.</li>
+      <li>작은 창이 뜨면 목록에 있는 걸 누르고 <b>연결</b>을 눌러요. 여러 개면 <code>USB JTAG</code>이라고 적힌 거예요.</li>
+      <li><b>Install</b>이 나올 때마다 눌러요.</li>
+      <li>1~2분쯤 기다려요. 그동안 선을 빼지 마세요.</li>
+    </ol>
+    <p class="box ok" style="margin:14px 0 0">파란 물고기가 나오면 끝이에요. 화면 위에 큐브를 올려 주세요.</p>
+  </section>
+
+  <section class="card">
+    <h2>노는 방법</h2>
+    <table>
+      <tr><th>톡톡, 두 번 치기</th><td>먹이가 떨어져요.</td></tr>
+      <tr><th>톡, 한 번 치기</th><td>물고기가 깜짝 놀라요.</td></tr>
+      <tr><th>기울이기</th><td>수초와 물방울이 같이 기울어요.</td></tr>
+      <tr><th>배부른데 계속 주기</th><td>물고기가 뚱뚱해져요.</td></tr>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>안 될 때</h2>
+    <ul>
+      <li><b>작은 창에 아무것도 없어요</b> → USB 선을 다른 걸로 바꿔 보세요.</li>
+      <li><b>중간에 멈췄어요</b> → 선을 뺐다가 다시 꽂고, 이 페이지를 새로 열어 다시 해 보세요.</li>
+      <li><b>끝났는데 화면이 까매요</b> → 선을 뺐다가 다시 꽂아 보세요.</li>
+    </ul>
+  </section>
+
+  <p class="foot">방구석테크랩이 개인적으로 만든 거예요. Waveshare의 공식 프로그램이 아니에요.<br>
+  버전 5.2 · <a href="https://github.com/tech-bgs/digital-fishtank">소스</a> · <a href="firmware/licenses/README.txt">라이선스</a></p>
+</main>
+</body>
+</html>
